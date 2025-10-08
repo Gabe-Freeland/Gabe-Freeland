@@ -1,6 +1,6 @@
-# 👋 Hi, I’m Gabe  
+# Hi, I’m Gabe  
 
-Welcome to my GitHub! I like building projects in **game dev, ai, and experimental coding projects**.  
+Welcome to my GitHub, I like building projects in **game dev, ai, and experimental coding projects**.  
 
 ---
 
