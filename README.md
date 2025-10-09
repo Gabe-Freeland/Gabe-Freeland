@@ -29,6 +29,3 @@ Welcome to my GitHub, I like building projects in **game dev, ai, and experiment
 ## 🌐 Connect with Me
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat)](https://linkedin.com/in/)  
 
----
-
-✨ Thanks for stopping by!  
